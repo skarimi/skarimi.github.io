@@ -9,7 +9,7 @@ redirect_from:
 
 I am a tenured Associate Professor in the Data Science and Artificial Intelligence (DSAI) Department of Faculty of Information Technology (IT) at Monash University. I'm a member of the Vision and Language Group. I am one of the editors-in-chief of ACL Rolling Review, the peer review platform for all major NLP conferences. I also serve as the ACL publicity director as well as Computational Linguistics journal publicity editor. 
 
-Prior to joining Monash University, I was a researcher at NICTA (Melbourne University Campus) for 4 years, followed by working as a principal research scientist at CSIRO (Australia's National Science Agency) for over 14 years where I worked and led multiple projects including..
+Prior to joining Monash University, I was a researcher at NICTA (Melbourne University Campus) for 4 years, followed by working as a principal research scientist at CSIRO (Australia's National Science Agency) for over 14 years where I worked and led multiple projects including adverse drug event extraction from social media and regulatory reports, clinical trial search, matching patients to clinical trials, and question answering over scientific literature for climate adaptation. 
 
 Research Topics
 ======
@@ -17,7 +17,7 @@ Research Topics
 - Interpretable, trustworthy and robust NLP
 - Evaluation of large language models
 - Retrieval augmented generation
-- Biomedical Information Retrieval
+- Biomedical information retrieval, summarisation and question answering
 
 News
 ======
