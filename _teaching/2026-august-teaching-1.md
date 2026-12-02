@@ -1,12 +1,13 @@
 ---
-title: "Teaching"
+title: "Teaching experience 1"
 collection: teaching
-type: "Undergraduate Course"
+type: "Workshop"
 permalink: /teaching/2026-august-teaching-1
-venue: "Monash University"
-date: 2026
-location: "Melbourne, Australia"
+venue: "University 1, Department"
+date: 2026-08-01
+location: "City, Country"
 ---
+
 
 
 
