@@ -2,7 +2,7 @@
 title: "Teaching"
 collection: teaching
 type: "Undergraduate Course"
-permalink: /teaching/teaching
+permalink: /teaching/2026-august-teaching-1
 venue: "Monash University"
 date: 2026
 location: "Melbourne, Australia"
