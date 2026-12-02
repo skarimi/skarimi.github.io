@@ -21,3 +21,8 @@ Research Topics
 
 News
 ======
+- September 2026: Accepted invitation to the role of workshop co-chair for SIGIR 2027 with Tracy Holloway King
+- July 2026: Attending SIGIR 2026, presenting a full-paper and a resource paper in the main conference and co-organising [The Second Workshop on Evaluation of Multimodal Generation](https://dl.acm.org/doi/10.1145/3805712.3808656)
+- June 2026: Joined Monash University on 9.Jun.2026
+- January 2026: Started as inaugural Publicity Editor of the Computational Linguistics Journal. 
+
