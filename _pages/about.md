@@ -22,7 +22,3 @@ Research Topics
 - Retrieval augmented generation
 - Biomedical information retrieval, summarisation and question answering
 
-News
-=======
-- October 2027: Attended EMNLP 2026. Together with the ARR EiCs we ran a BoF session [ARR Editors-in-Chief Meet’n’Greet](https://2026.emnlp.org/program/bof/).
-- September 2026: Accepted invitation to the role of workshop co-chair for SIGIR 2027 with Tracy Holloway King
