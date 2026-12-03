@@ -15,6 +15,7 @@ I have a PhD in Computer Science (Natural language Processing) on Machine Transl
 
 Research Topics
 ======
+- Low-resource domain-specific models
 - Multilingual multicultural NLP using Large language models
 - Interpretable, trustworthy and robust NLP
 - Evaluation of large language models
@@ -23,8 +24,10 @@ Research Topics
 
 News
 ======
-- October 2027: Attended EMNLP 2026. Together with the ARR EiCs we ran a BoF session for Meet and Greet the ARR Editors-in-Chief.
+- October 2027: Attended EMNLP 2026. Together with the ARR EiCs we ran a BoF session [ARR Editors-in-Chief Meet’n’Greet](https://2026.emnlp.org/program/bof/).
 - September 2026: Accepted invitation to the role of workshop co-chair for SIGIR 2027 with Tracy Holloway King
+- September 2026: A full-paper entitled "[Improving the Evaluation of Biomedical Question Answering with Few Human Preference Signals](https://aclanthology.org/2026.findings-aacl.6.pdf)" accepted at findings of AACL 2026.
+- August 2026: A resource paper, entitled "CT-bias: a Dataset for Auditing the Impact of Patients' Sensitive Information on Clinical Trial Matching" accepted at CIKM 2026.
 - August 2026: A full paper entitled "RegionDoc-R1: Reinforcing Semantic Layout-Aware Reasoning for Document Understanding" accepted at EMNLP 2026.
 - July 2026: Attending SIGIR 2026, presenting a full-paper and a resource paper in the main conference and co-organising [The Second Workshop on Evaluation of Multimodal Generation](https://dl.acm.org/doi/10.1145/3805712.3808656)
 - June 2026: Joined Monash University on 9.Jun.2026
