@@ -14,7 +14,7 @@ Prior to joining Monash University, I was a researcher at NICTA (Melbourne Unive
 I have a PhD in Computer Science (Natural Language Processing) on Machine Translation from RMIT University, Melbourne, Australia (2005-2008). 
 
 Research Topics
-======
+=======
 - Low-resource domain-specific models
 - Multilingual multicultural NLP using Large language models
 - Interpretable, trustworthy and robust NLP
@@ -23,7 +23,7 @@ Research Topics
 - Biomedical information retrieval, summarisation and question answering
 
 News
-======
+=======
 - October 2027: Attended EMNLP 2026. Together with the ARR EiCs we ran a BoF session [ARR Editors-in-Chief Meet’n’Greet](https://2026.emnlp.org/program/bof/).
 - September 2026: Accepted invitation to the role of workshop co-chair for SIGIR 2027 with Tracy Holloway King
 - September 2026: A full-paper entitled "[Improving the Evaluation of Biomedical Question Answering with Few Human Preference Signals](https://aclanthology.org/2026.findings-aacl.6.pdf)" accepted at findings of AACL 2026.
