@@ -11,7 +11,7 @@ redirect_from:
 
 Monash University Courses
 ======
-* Applied Artificial Intelligence (), Semester 2, 2027
+* Practical artificial intelligence application and development (FIT2131), Semester 2, 2027
 * Natural Language Processing (FIT5217), Semester 1, 2027
 * Data Science/Computer Science Project (FIT3163), Semester 2, 2026
 
