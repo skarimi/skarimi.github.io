@@ -12,11 +12,11 @@ Monash University PhD and MPhil Students
 ======
 * Yuhao Tian, Topic: From Biodiversity Evidence to Research Hypotheses: Causal Discovery with Data and Literature
 
-External Supervision
+External PhD Supervision
 ======
-* Nathan Inkiriwang, Sydney University, Topic: Financial Temporal Reasoning 
-* Yigong Gan, Sydney University, Sydney University, Topic: NLP for Clinical Coding
-* Tomas Turek, RMIT University, Topic: NLP for Climate 
+* Nathan Inkiriwang (2026-present), Sydney University, Topic: Financial Temporal Reasoning 
+* Yigong Gan (2025-present), Sydney University, Sydney University, Topic: NLP for Clinical Coding
+* Tomas Turek (2024-present), RMIT University, Topic: NLP for Climate 
   
 PhD Graduates 
 ======
@@ -34,16 +34,16 @@ Masters Graduates
 
 Honours or Intern 
 ======
-* 2023---2024, Harrison Bailey, CSIRO summer student, ANU University (co-supervisors: Xiang Dai, Necva Bolucu, Melanie McGrath)
-* 2023---2024, Ritvik Dinesh, CSIRO summer student, Sydney University (co-supervisors: Xiang Dai, Byron Fang)
-* 2023---2024, Hashem Hijazi, CSIRO summer student, Sydney University (co-supervisors: Diego Molla, Vincent Nguyen) 
-* 2022---2023, Angel Wu, CSIRO summer student, Monash University (co-supervisor: Xiang Dai)
-* 2022---2023, Mong Yuan Sim, CSIRO summer student, Adelaide University (co-supervisor: Xiang Dai)
-* 2022---2023, Skyler Zou, CSIRO summer student, UNSW (co-supervisor: Xiang Dai, Grant Brinkworth)
+* 2023--2024, Harrison Bailey, CSIRO summer student, ANU University (co-supervisors: Xiang Dai, Necva Bolucu, Melanie McGrath)
+* 2023--2024, Ritvik Dinesh, CSIRO summer student, Sydney University (co-supervisors: Xiang Dai, Byron Fang)
+* 2023--2024, Hashem Hijazi, CSIRO summer student, Sydney University (co-supervisors: Diego Molla, Vincent Nguyen) 
+* 2022--2023, Angel Wu, CSIRO summer student, Monash University (co-supervisor: Xiang Dai)
+* 2022--2023, Mong Yuan Sim, CSIRO summer student, Adelaide University (co-supervisor: Xiang Dai)
+* 2022--2023, Skyler Zou, CSIRO summer student, UNSW (co-supervisor: Xiang Dai, Grant Brinkworth)
 * 2021--2022, Liam Watts, CSIRO summer student and internship, Sydney University (co-supervisor: Maciej Rybinski)
-* 2020---2022, Aleney Khoo, CSIRO summer student  and honours thesis, University of Sydney (co-supervisor: Maciej Rybinski, Adam Dunn)
-* 2016---2017, Xiang Dai, Industrial trainee, University of Sydney
-* 2016---2018, Vincent Nguyen, CSIRO summer student, University of Sydney
-* 2014---2015, Han Zhao, CSIRO summer student, University Technology of Sydney
-* 2013---2013, Allan Jun Yin, Industrial trainee, Australian National University
-* 2012---2013, John Lingad, CSIRO summer student and honours thesis, University of Sydney
+* 2020--2022, Aleney Khoo, CSIRO summer student  and honours thesis, University of Sydney (co-supervisor: Maciej Rybinski, Adam Dunn)
+* 2016--2017, Xiang Dai, Industrial trainee, University of Sydney
+* 2016--2018, Vincent Nguyen, CSIRO summer student, University of Sydney
+* 2014--2015, Han Zhao, CSIRO summer student, University Technology of Sydney
+* 2013--2013, Allan Jun Yin, Industrial trainee, Australian National University
+* 2012--2013, John Lingad, CSIRO summer student and honours thesis, University of Sydney
