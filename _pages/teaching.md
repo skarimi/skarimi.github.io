@@ -9,9 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
-University Courses
+Monash University Courses
 ======
-* Natural Language Processing, Semester 1, 2027
+* Applied Artificial Intelligence (), Semester 2, 2027
+* Natural Language Processing (FIT5217), Semester 1, 2027
 * Data Science/Computer Science Project (FIT3163), Semester 2, 2026
 
 Tutorials
@@ -21,10 +22,5 @@ Tutorials
   
 Other
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
+* CSIRO STEM Professional in School (2013-2026)
+* Guest lecturer, Information Retrieval, RMIT University 
