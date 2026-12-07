@@ -12,7 +12,7 @@ Editorial Roles
 ======
 * Editor-in-Chief for ACL Rolling Review (Oct 2024--present)
 * Publicity Editor, Computational Linguistics Journal (Jan 2026--present)
-* Guest Editor, The ACM Transactions on Interactive Intelligent Systems (TiiS) special issue on Systematizing Knowledge in Interactive Intelligent Technologies, 2025-2026 
+* Guest Editor, The ACM Transactions on Interactive Intelligent Systems (TiiS) special issue on Systematizing Knowledge in Interactive Intelligent Technologies (2025--2026) 
 
 Organisational Roles
 ======
