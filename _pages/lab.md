@@ -34,6 +34,7 @@ Masters Graduates
 
 Honours or Intern 
 ======
+* 2026-2027, Somnath Roy, Monash University 
 * 2023--2024, Harrison Bailey, CSIRO summer student, ANU University (co-supervisors: Xiang Dai, Necva Bolucu, Melanie McGrath)
 * 2023--2024, Ritvik Dinesh, CSIRO summer student, Sydney University (co-supervisors: Xiang Dai, Byron Fang)
 * 2023--2024, Hashem Hijazi, CSIRO summer student, Sydney University (co-supervisors: Diego Molla, Vincent Nguyen) 
