@@ -22,6 +22,7 @@ Postdocs (CSIRO)
 ======
 * Jiyu Chen
 * Byron Fang
+* Huichen Yang
 * Shakila Tonni
 * Vincent Nguyen
 * Xiang Dai
