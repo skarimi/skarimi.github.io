@@ -17,20 +17,30 @@ External PhD Supervision
 * Nathan Inkiriwang (2026-present), Sydney University, Topic: Financial Temporal Reasoning 
 * Yigong Gan (2025-present), Sydney University, Topic: NLP for Clinical Coding 
 * Tomas Turek (2024-present), RMIT University, Topic: NLP for Climate 
-  
-PhD Graduates 
-======
-* Chao Wang (2024-2026), University of Technology Sydney, Topic: Multimodal LLMs (co-supervisors: Lina Yao, Huichen Yang, Yi Yang)
-* Hanna Pethani (2022—2025), Sydney University, Topic: Dental NLP, (co-supervisors: Adam Dunn, Heiko Spallek, Mike Conway, Xiang Dai)
-* Vincent Nguyen (2019-2023), Australian National University, Topic: Domain-specific Question Answering (co-supervisor: Zhenchang Xing, Maciej Rybinsky)
-* Wenyi Tay (2018-2023), RMIT University, Topic: Opinion Summarisation (co-supervisors: Jenny Zhang and Stephen Wan)
-* Sonit Singh (2018-2021), Macquarie University, Radiology Report Generation (co-supervisors: Len Hamey, Kevin Ho-Shon)
-* Xiang Dai (2017-2021), Sydney University, Topic: Information extraction (co-supervisors: Cecile Paris, Ben Hachey)
 
-Masters Graduates 
+Postdocs (CSIRO)
 ======
-* Liangji Kong (2025), UNSW, Topic: NLP for Climate Adaptation, UNSW (co-supervised with Aditya Joshi)
-* Crispin Almodovar (2022-2025, part-time), Central Queensland University, Topic: NLP for Cyber Security (co-supervisors: Fariza Sabrina, Salahuddin Azad)
+* Jiyu Chen
+* Byron Fang
+* Shakila Tonni
+* Vincent Nguyen
+* Xiang Dai
+* Maciej Rybinski
+* Aditya Joshi
+
+PhD Alumni 
+======
+* 2024-2026, Chao Wang, University of Technology Sydney, Topic: Multimodal LLMs (co-supervisors: Lina Yao, Huichen Yang, Yi Yang)
+* 2022-2025, Hanna Pethani, Sydney University, Topic: Dental NLP, (co-supervisors: Adam Dunn, Heiko Spallek, Mike Conway, Xiang Dai)
+* 2019-2023, Vincent Nguyen, Australian National University, Topic: Domain-specific Question Answering (co-supervisor: Zhenchang Xing, Maciej Rybinsky)
+* 2018-2023, Wenyi Tay, RMIT University, Topic: Opinion Summarisation (co-supervisors: Jenny Zhang and Stephen Wan)
+* 2018-2021, Sonit Singh, Macquarie University, Radiology Report Generation (co-supervisors: Len Hamey, Kevin Ho-Shon)
+* 2017-2021, Xiang Dai, Sydney University, Topic: Information extraction (co-supervisors: Cecile Paris, Ben Hachey)
+
+Masters Alumni 
+======
+* 2025, Liangji Kong, UNSW, Topic: NLP for Climate Adaptation, UNSW (co-supervised with Aditya Joshi)
+* 2022-2025, Crispin Almodovar (part-time), Central Queensland University, Topic: NLP for Cyber Security (co-supervisors: Fariza Sabrina, Salahuddin Azad)
 
 Honours or Intern 
 ======
