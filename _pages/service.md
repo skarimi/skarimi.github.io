@@ -17,6 +17,7 @@ Editorial Roles
 Organisational Roles
 ======
 * Publicity Director of the Association for Computational Linguistics (ACL), 2023-present
+* Advisory Board, Widening NLP, an ACL-affiliated affinity group dedicated to increasing the visibility and participation of researchers from underrepresented groups within the NLP, CL, and AI communities. (2025–2027)
 * Deputy Publicity Director of the Association for Computational Linguistics (ACL), 2020-2022
 * President of the Australasian Language Technology Association (ALTA), 2019-2020
 * Executive member of the Australasian Language Technology Association (ALTA), 2015-2022
