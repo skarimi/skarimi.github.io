@@ -10,9 +10,13 @@ redirect_from:
 
 Talks, Panel, and Outreach
 ======
-* Invited talk, co-presented with Dr N. Bolucu at the workshop on ``Developing High-Quality Lao Language Data to Advance Lao AI'' organised by the Lao Journalists’ Association (LJA) and the Research Institute for Smart Technology (RIST), supported by the Australian    bassy, Title: ``Natural Language Processing for Low-resource Languages'' (Dec   ber 2025).
-* Invited talk, an event at the University of Sydney for a delegation from the Indonesian Ministry of Higher Education, Science, and Technology, Title: ``Natural Language Processing for Research'' (Dec   ber 2025). 
-* Invited talk, UNSW BioMedical Machine Learning Lab, Title: ``Measuring summarisation quality of Large Language Models on scientific articles'' (March 2025)
+* Panel, 2026
+* Invited talk, co-presented with Dr N. Bolucu at the workshop on ``Developing High-Quality Lao Language Data to Advance Lao AI'' organised by the Lao Journalists’ Association (LJA) and the Research Institute for Smart Technology (RIST), supported by the Australian embassy,
+  Title: ``Natural Language Processing for Low-resource Languages'' (Dec   ber 2025).
+* Invited talk, an event at the University of Sydney for a delegation from the Indonesian Ministry of Higher Education, Science, and Technology
+  Title: ``Natural Language Processing for Research'' (Dec   ber 2025). 
+* Invited talk, UNSW BioMedical Machine Learning Lab
+  Title: ``Measuring summarisation quality of Large Language Models on scientific articles'' (March 2025)
 * Invited talk, Google Developers Group, Co-presented with the CSIRO colleagues and Google partners on AI for Science program (Nov   ber 2024)
 * Panelist, How Are    erging Research Trends Shaping a Changing Acad   ic Landscape?,  AI and Cyber Futures Institute annual research conference (Nov   ber 2024)
 * Panelist, AI for Science (A Google and CSIRO co-hosted community discussion), 2024 eResearch Australasia Conference (October 2024)
@@ -20,7 +24,7 @@ Talks, Panel, and Outreach
 * Presentation Matters: How to Communicate Science in the NLP Venues and in the Wild?, 3-hour tutorial co-presented with Dr C. Paris and Prof G. Haffari, ACL 2024 Conference (August 2024)
 * Panelist at ``Building a strong AI presence for SMEs to make the best of what technology can offer… securely'', AI and Cyber for SME Growth Symposium 2021, 22 June 2021.
 * Media report by Medical Republic, February 2021  
-     href  https://wildhealth.net.au/intelligent-clinical-trials/}  Intelligent clinical trials}.
+  Title: Intelligent clinical trials.
 * Media report by Medical Republic, January 2020  
        href  http://medicalrepublic.com.au/why-health-is-the-worst-case-scenario-for-text-mining/24940}  Why health is the `worst case' scenario for text mining}}.
 *  Tutorial Speaker at Australasian Language Technology Association 2019 Tutorial}, Dec   ber 2019  
