@@ -15,7 +15,7 @@ Monash University PhD and MPhil Students
 External PhD Supervision
 ======
 * Nathan Inkiriwang (2026-present), Sydney University, Topic: Financial Temporal Reasoning 
-* Yigong Gan (2025-present), Sydney University, Sydney University, Topic: NLP for Clinical Coding
+* Yigong Gan (2025-present), Sydney University, Topic: NLP for Clinical Coding 
 * Tomas Turek (2024-present), RMIT University, Topic: NLP for Climate 
   
 PhD Graduates 
