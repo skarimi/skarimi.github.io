@@ -11,41 +11,41 @@ redirect_from:
 Talks, Panel, and Outreach
 ======
 * Panel, *Forum on the Future: Who Controls the AI Economy?*, University of Melbourne Model United Nations Society, September 2026
-* Invited talk, co-presented with Dr N. Bolucu at the workshop on *Developing High-Quality Lao Language Data to Advance Lao AI* organised by the Lao Journalists’ Association (LJA) and the Research Institute for Smart Technology (RIST), supported by the Australian embassy, Dec 2025
-  	Title: Natural Language Processing for Low-resource Languages
-* Invited talk, an event at the University of Sydney for a delegation from the Indonesian Ministry of Higher Education, Science, and Technology, Dec 2025
-  	Title: Natural Language Processing for Research
-* Invited talk, UNSW BioMedical Machine Learning Lab
-  	Title: ``Measuring summarisation quality of Large Language Models on scientific articles'' (March 2025)
-* Invited talk, Google Developers Group, Co-presented with the CSIRO colleagues and Google partners on *AI for Science* program (Nov   ber 2024)
-* Panelist, *How Are emerging Research Trends Shaping a Changing Academic Landscape?*,  AI and Cyber Futures Institute annual research conference (November 2024)
-* Panelist, *AI for Science* (A Google and CSIRO co-hosted community discussion), 2024 eResearch Australasia Conference (October 2024)
-* Commoditising the use of AI for scientists: How AI-agents assist and transform scientific discovery, co-presented with Dr Q. Lu and Dr S. Harrar, 2024 eResearch Australasia Conference (October 2024)
-* Presentation Matters: How to Communicate Science in the NLP Venues and in the Wild?, 3-hour tutorial co-presented with Dr C. Paris and Prof G. Haffari, ACL 2024 Conference (August 2024)
-* Panelist at ``Building a strong AI presence for SMEs to make the best of what technology can offer… securely'', AI and Cyber for SME Growth Symposium 2021, 22 June 2021.
+* Invited talk, co-presented with Dr N. Bolucu at the workshop on *Developing High-Quality Lao Language Data to Advance Lao AI* organised by the Lao Journalists’ Association (LJA) and the Research Institute for Smart Technology (RIST), supported by the Australian embassy, December 2025\
+	Title: Natural Language Processing for Low-resource Languages
+* Invited talk, an event at the University of Sydney for a delegation from the Indonesian Ministry of Higher Education, Science, and Technology, December 2025\
+  	Title: Natural Language Processing for Research.
+* Invited talk, UNSW BioMedical Machine Learning Lab, March 2025\
+  	Title: Measuring summarisation quality of Large Language Models on scientific articles.
+* Invited talk, Google Developers Group, Co-presented with the CSIRO colleagues and Google partners on *AI for Science* program, November 2024
+* Panelist, *How Are emerging Research Trends Shaping a Changing Academic Landscape?*,  AI and Cyber Futures Institute annual research conference, November 2024
+* Panelist, *AI for Science* (A Google and CSIRO co-hosted community discussion), eResearch Australasia Conference, October 2024
+* Talk, eResearch Australasia Conference, co-presented with Dr Q. Lu and Dr S. Harrar, October 2024
+	Title: Commoditising the use of AI for scientists: How AI-agents assist and transform scientific discovery.
+* Tutorial, *Presentation Matters: How to Communicate Science in the NLP Venues and in the Wild?*, 3-hour tutorial co-presented with Dr C. Paris and Prof G. Haffari, ACL 2024 Conference, August 2024
+* Panelist at *Building a strong AI presence for SMEs to make the best of what technology can offer… securely*, AI and Cyber for SME Growth Symposium 2021, 22 June 2021.
 * Media report by Medical Republic, February 2021  
   Title: Intelligent clinical trials.
 * Media report by Medical Republic, January 2020  
   Title: Why health is the worst case scenario for text mining.
-*  Tutorial Speaker at Australasian Language Technology Association 2019 Tutorial}, Dec   ber 2019  
+*  Tutorial Speaker at Australasian Language Technology Association 2019 Tutorial, December 2019  
 	Title: [NLP for Healthcare in the Absence of a Healthcare Dataset](https://alta2019.alta.asn.au/tutorial), co-presented with Aditya Joshi.
-*  Speaker at CSIRO Connect 2019}, August 2019  
-Title: AI for Health.
+*  Speaker at CSIRO Connect 2019, August 2019 
+	Title: AI for Health.
 * Speaker for Big Day of Data61 Scholars, February 2019  
-Title: Your social media and our research.
-*  Panelist at Sydney Natural Language Processing Meetup}, April 2018  
-Panel topic: The next 30 years of information extraction.
+	Title: Your social media and our research.
+*  Panel, *The next 30 years of information extraction*, Sydney Natural Language Processing Meetup, April 2018  
 *  Invited speaker at CMCRC (Capital Markets CRC), July 2017
-Title: Information extraction and retrieval for decision making in health and precision medicine 
-*  Invited talk at Australian Institute of Health and Welfare, 2017  
-Title: Textual Analysis: Techniques, New Data, Opportunities and Challenges}, co-presented with Cecile Paris.
-*  Invited talk at PwC (PriceWaterhouseCoopers) Australia, 2015}  
+	Title: Information extraction and retrieval for decision making in health and precision medicine 
+*  Invited talk at Australian Institute of Health and Welfare, , co-presented with Cecile Paris, 2017  
+	Title: Textual Analysis: Techniques, New Data, Opportunities and Challenges.
+*  Invited talk at PwC (PriceWaterhouseCoopers) Australia, 2015  
 	  Presented on behalf of Scientists  & Math   aticians in School to share my experience as a volunteer scientist.
-*  Invited speaker at ARCS Australia Scientific Congress} (https://www.arcs.com.au/), ARCS Pharmacovigilance and Social Media, June 2014  
-	 Title:        Text Mining for Pharmacovigilance}, presented at Pharmacovigilance and Social Media Session.
+*  Invited speaker at [ARCS Australia Scientific Congress](https://www.arcs.com.au/), ARCS Pharmacovigilance and Social Media, June 2014  
+	 Title: Text Mining for Pharmacovigilance}, presented at Pharmacovigilance and Social Media Session.
 *  Invited talk at Amsterdam University, Information Retrieval Group, 2011
 	Title: Systematic Reviews for Evidence-Based Medicine.
-* Invited talk at the monthly meetings of Linux users of Victoria (LUV), The University of Melbourne, 1st June 2010.  
+* Invited talk at the monthly meetings of Linux users of Victoria (LUV), The University of Melbourne, June 2010 
     Title: Biomedical Search Engines.
 
 
