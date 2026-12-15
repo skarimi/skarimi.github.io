@@ -35,7 +35,7 @@ Talks, Panel, and Outreach
 * Speaker for Big Day of Data61 Scholars, February 2019  
 	Title: Your social media and our research.
 *  Panel, *The next 30 years of information extraction*, Sydney Natural Language Processing Meetup, April 2018  
-*  Invited speaker at CMCRC (Capital Markets CRC), July 2017
+*  Invited speaker at CMCRC (Capital Markets CRC), July 2017\
 	Title: Information extraction and retrieval for decision making in health and precision medicine 
 *  Invited talk at Australian Institute of Health and Welfare, , co-presented with Cecile Paris, 2017  
 	Title: Textual Analysis: Techniques, New Data, Opportunities and Challenges.
