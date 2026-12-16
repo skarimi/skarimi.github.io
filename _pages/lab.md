@@ -8,9 +8,16 @@ redirect_from:
 ---
 {% include base_path %}
 
+Future Applicants
+======
+I am not taking any new MPhil or PhD applicants for the current round of scholarships at Monash. For the second round, please email me with the following:
+Your CV, transcripts, and a one page proposal. Your email and proposal should not be a summary of my past research, nor should be be fully written by AI tools. It should reflect your own research interest and how it relates to my expertise. 
+At this time, I do not have any scholarships to offer and applicants need to apply for the university central scholarships. 
+
 Monash University PhD and MPhil Students
 ======
-* Yuhao Tian, Topic: From Biodiversity Evidence to Research Hypotheses: Causal Discovery with Data and Literature
+* Yuhao Tian, Associate supervisor, Topic: From Biodiversity Evidence to Research Hypotheses: Causal Discovery with Data and Literature
+  
 
 External PhD Supervision
 ======
